@@ -1,10 +1,9 @@
-# dashboard_US_Flight_Delay-Data_analyst
-
-# US Flight Delay Dashboard
+# US Flight Delay Dashboard Data Analyst
 
 Proyek analisis data keterlambatan penerbangan di Amerika Serikat (US Flight Delay) menggunakan Microsoft Excel dan Tableau. Proyek ini bertujuan untuk mengolah, menganalisis, dan memvisualisasikan data penerbangan guna memperoleh informasi mengenai pola keterlambatan, performa penerbangan, serta faktor-faktor yang berkaitan dengan keterlambatan penerbangan.
 
 ## Preview 
+![image alt](https://github.com/dewipamularsih/dashboard_US_Flight_Delay-Data_analyst-/blob/9fae85632eedb64d434aee6c1509f2280474e233/us%20flight%20delay.png)
 
 ## Tools yang Digunakan
 
